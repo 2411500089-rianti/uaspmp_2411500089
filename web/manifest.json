@@ -1,0 +1,8 @@
+{
+  "name": "Data Mahasiswa",
+  "short_name": "Data Mahasiswa",
+  "start_url": ".",
+  "display": "standalone",
+  "description": "Aplikasi Data Mahasiswa Flutter",
+  "orientation": "portrait"
+}
